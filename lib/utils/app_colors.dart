@@ -1,0 +1,22 @@
+import 'dart:ui';
+
+const Color kPrimaryColor = Color(0xFFE1B4BB);
+const Color kSecondaryColor = Color(0xFFA4DDC3);
+const Color kSecondaryColorShade2 = Color(0xFF94E0C2);
+const Color kSecondaryColor2 = Color(0xFFD8B9F1);
+const Color kWhiteColor = Color(0xffFFFFFF);
+const Color kPrimaryAccentColor = Color(0xFFFFE9EC);
+const Color kSecondaryAccentColor = Color(0xFFD7B8F1);
+const Color kBlackColor = Color(0xFF000000);
+const Color kHeadingTextColor = Color(0xFF232333);
+const Color kGreyColor = Color(0xFF656665);
+const Color kDarkGreyColor = Color(0xFF4E4E4E);
+const Color kDarkGreyQuoteColor = Color(0xFF4D4D4D);
+const Color kLightGreyColor = Color(0xFF5F6265);
+const Color kDrawerBgColor = Color(0xFFFFDAB9);
+const Color kPeachColor = Color(0xFFFEE5A5);
+const Color kAmberColor = Color (0xFFFFCD1A);
+const Color kInactiveStarColor = Color(0xFFE9EBED);
+const Color kModalColor = Color(0xFFEDD6FF);
+const Color kHintColor = Color(0xFFC7C7C7);
+const Color kRedColor = Color(0xFFFF0000);
